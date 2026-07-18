@@ -1,0 +1,120 @@
+Before doing any work, perform a READ-ONLY audit.
+
+Repositories:
+
+- Alba (reference)
+- documents (target)
+
+Do NOT modify either repository.
+
+Do NOT commit anything.
+
+Do NOT create files.
+
+Your only task is to understand the current state.
+
+==================================================
+Objective
+==================================================
+
+Compare the current Documents repository against the Alba Document System.
+
+I want to know how close the new repository is to Alba from a documentation and template perspective.
+
+Ignore implementation code.
+
+Ignore payroll logic.
+
+Ignore leave automation.
+
+Ignore contract automation.
+
+Focus only on the document system itself.
+
+==================================================
+Review
+==================================================
+
+Inspect both repositories and report on:
+
+1. Template Library
+- Which templates exist in Alba?
+- Which templates now exist in the documents repository?
+- Are any templates still missing?
+
+2. Template Quality
+- Structure
+- Sections
+- Bilingual formatting
+- Placeholder consistency
+- Professional appearance
+
+3. Stationery System
+- Is the stationery concept documented?
+- Is anything missing compared to Alba?
+
+4. Placeholder System
+- Is it documented?
+- Is it consistent?
+
+5. Archive Concepts
+- Snapshot strategy
+- Archive policies
+- Audit trail
+
+6. Stamp System
+- Is it documented?
+- Any missing concepts?
+
+7. Document Engine
+- How much of Alba's document architecture has been captured in the new repository?
+
+==================================================
+Deliverables
+==================================================
+
+Produce a report with:
+
+## Executive Summary
+
+## What has already been successfully migrated
+
+## What is still missing
+
+## Any regressions compared to Alba
+
+## Overall completeness (%)
+
+Rate each area from 0–100:
+
+- Templates
+- Documentation
+- Architecture
+- Placeholder System
+- Stationery
+- Document Workflow
+- Reusability
+
+Finally answer these questions:
+
+1. If Alba disappeared tomorrow, could the document system be rebuilt using only the new repository?
+
+2. What are the highest-priority gaps remaining?
+
+==================================================
+Rules
+==================================================
+
+READ-ONLY.
+
+No commits.
+
+No code.
+
+No modifications.
+
+No improvements.
+
+No assumptions.
+
+Only inspect and report.
