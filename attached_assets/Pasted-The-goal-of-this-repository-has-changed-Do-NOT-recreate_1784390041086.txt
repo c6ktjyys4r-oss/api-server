@@ -1,0 +1,109 @@
+The goal of this repository has changed.
+
+Do NOT recreate the Alba application.
+
+Do NOT recreate the Alba document engine.
+
+Do NOT recreate workflows, business rules, audit systems, archive systems, or integrations.
+
+==================================================
+Objective
+==================================================
+
+Use the Alba Document System ONLY as a visual and structural reference.
+
+Read the document templates from Alba.
+
+Then recreate them inside this repository as standalone, manual business documents.
+
+I want the new repository to provide the same professional quality as Alba, but without any dependency on an ERP.
+
+==================================================
+Rules
+==================================================
+
+Read Alba.
+
+Understand the document.
+
+Rewrite it inside this repository.
+
+Keep the same professional appearance.
+
+Keep the same sections.
+
+Keep the same order.
+
+Keep the same bilingual layout.
+
+Keep the same signatures.
+
+Keep the same official formatting.
+
+Keep the same tables where appropriate.
+
+Replace every dynamic value with a placeholder.
+
+Examples:
+
+{{CompanyName}}
+
+{{EmployeeName}}
+
+{{NationalID}}
+
+{{IBAN}}
+
+{{Amount}}
+
+{{Date}}
+
+{{ReferenceNumber}}
+
+Nothing should require a database.
+
+Nothing should require payroll.
+
+Nothing should require contracts.
+
+Nothing should require leave calculations.
+
+Nothing should require employee records.
+
+Everything must be manually fillable.
+
+==================================================
+Important
+==================================================
+
+Do NOT spend time documenting:
+
+- Archive System
+- Audit Trail
+- Business Rules
+- Workflow Engine
+- State Machines
+- Database Design
+- APIs
+- Integrations
+- ERP Architecture
+
+Those belong to Alba.
+
+This repository is ONLY a high-quality document library.
+
+==================================================
+Quality Standard
+==================================================
+
+Every template should look as if it came from Alba.
+
+If someone prints it on company letterhead, it should be indistinguishable from an official Alba document.
+
+The difference is that every field is completed manually instead of automatically.
+
+==================================================
+Goal
+==================================================
+
+The documents repository should become a premium collection of professional bilingual business document templates that any company can download, fill manually, print, sign, and archive without installing any software.
