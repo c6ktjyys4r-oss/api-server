@@ -1,0 +1,157 @@
+The template library is feature-complete.
+
+From this point forward:
+
+DO NOT create new templates.
+
+DO NOT redesign the repository.
+
+DO NOT add workflows.
+
+DO NOT add business logic.
+
+DO NOT add ERP concepts.
+
+Your only objective is polishing.
+
+==================================================
+Mission
+==================================================
+
+Raise the overall quality of the document library from approximately:
+
+Template Quality: 9.8/10
+
+Professional Appearance: 9.7/10
+
+to a true production-quality 10/10 library.
+
+Think like a professional document designer, not a software engineer.
+
+==================================================
+Review every template
+==================================================
+
+Inspect every template individually.
+
+Improve only where improvement is genuinely needed.
+
+Examples:
+
+• Visual consistency
+
+• Heading hierarchy
+
+• Typography consistency
+
+• Arabic and English alignment
+
+• Spacing
+
+• Margins
+
+• Table consistency
+
+• Signature block consistency
+
+• Placeholder consistency
+
+• Professional legal wording
+
+• Readability
+
+• Printing friendliness
+
+• White space
+
+• Alignment of bilingual sections
+
+==================================================
+Editing Experience
+==================================================
+
+The documents must be extremely easy to edit manually.
+
+Ensure:
+
+• Clear placeholder names
+
+• Consistent placeholder naming
+
+• Logical field grouping
+
+• Easy-to-follow layout
+
+• No clutter
+
+• No unnecessary repetition
+
+• Clean Markdown formatting
+
+• Easy conversion to Word or PDF
+
+==================================================
+Consistency
+==================================================
+
+Every template should feel like it belongs to the same design system.
+
+Unify:
+
+• Titles
+
+• Section spacing
+
+• Table styles
+
+• Signature blocks
+
+• Footer style
+
+• Placeholder style
+
+• Version block
+
+• Notes block
+
+• Company information block
+
+==================================================
+Do NOT
+==================================================
+
+Do NOT add new features.
+
+Do NOT add automation.
+
+Do NOT add business rules.
+
+Do NOT add calculations.
+
+Do NOT add integrations.
+
+Do NOT rewrite templates that are already excellent.
+
+Only improve where a real quality gain exists.
+
+==================================================
+Final Deliverable
+==================================================
+
+Provide a polishing report including:
+
+- Templates reviewed
+- Improvements made
+- Consistency improvements
+- Editing experience improvements
+- Printing improvements
+
+Finally provide an honest score for:
+
+- Template Quality
+- Professional Appearance
+- Ease of Editing
+- Printing Readiness
+- Consistency
+
+The goal is for this repository to feel like a premium, professionally designed business document library that any company could adopt immediately with minimal manual editing.
